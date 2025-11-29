@@ -1,0 +1,40 @@
+.main{
+    display: flex;  
+    background-color: rgb(44, 200, 214);
+    width: 600px;
+    height: 300px;
+    margin: 40px auto;
+    border: 4px dotted white;
+    border-bottom: 8px solid darkblue;
+    border-radius: 20px;
+    justify-content: space-around;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    }
+
+img{
+    width: 200px;
+    height: 200px;
+    margin-top: 40px;
+    box-sizing: border-box;
+    border: 6px double black;
+    }
+
+.intro{
+    display: block;
+    margin-top: 30px;
+    text-align: center;
+    }
+
+.phd{
+    margin-top: 40px;
+    }
+    
+.froo{
+    border: 5px dotted white;
+    border-radius: 30px;
+    box-sizing: border-box;
+    box-shadow: inherit;
+    } 
+
+    
+
